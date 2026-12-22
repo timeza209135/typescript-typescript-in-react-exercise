@@ -1,0 +1,51 @@
+.todo-app {
+  box-sizing: border-box;
+  width: min(420px, calc(100% - 2rem));
+  padding: 2rem;
+  text-align: center;
+}
+
+.todo-app h1 {
+  margin: 0 0 1.25rem;
+  white-space: nowrap;
+  font-size: clamp(2rem, 8vw, 3.2rem);
+}
+
+.todo-app form {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.todo-app input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.55em 0.75em;
+  border: 1px solid #555;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+
+.todo-app ul {
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.todo-app li {
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid #3a3a3a;
+}
+
+@media (prefers-color-scheme: light) {
+  .todo-app input {
+    border-color: #ccc;
+  }
+
+  .todo-app li {
+    border-bottom-color: #e5e5e5;
+  }
+}
