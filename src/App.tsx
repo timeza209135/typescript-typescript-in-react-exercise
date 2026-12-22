@@ -1,8 +1,8 @@
 import "./App.css";
+import Greeting from "./components/Greeting";
 
 function App() {
-  // TODO4 : Render ออกมาใน App.tsx
-  return;
+  return <Greeting name="Bank" age={25} />;
 }
 
 export default App;
