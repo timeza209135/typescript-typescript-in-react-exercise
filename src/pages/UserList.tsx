@@ -1,9 +1,15 @@
 import { Link } from "react-router-dom";
 
 // TODO2: กำหนด Type สำหรับ user
+// โครงสร้างของ user 1 คน ให้ตรงกับข้อมูลใน array users
+type User = {
+  id: number;
+  name: string;
+};
 
 const UsersList = () => {
-  const users = [
+  // User[] คือ array ที่สมาชิกทุกตัวเป็น User
+  const users: User[] = [
     { id: 1, name: "Alice" },
     { id: 2, name: "Bob" },
     { id: 3, name: "Charlie" },
